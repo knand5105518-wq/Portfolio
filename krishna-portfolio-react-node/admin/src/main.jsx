@@ -8,7 +8,7 @@ import "./styles/global.css";
 
 createRoot(document.getElementById("root")).render(
   <React.StrictMode>
-    <BrowserRouter basename="/admin">
+    <BrowserRouter basename="/">
       <ToastProvider>
         <AuthProvider>
           <App />
