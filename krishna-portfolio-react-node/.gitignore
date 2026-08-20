@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.local
+*.log
+
+# Uploaded profile photos, project images and resumes
+backend/uploads/
+
+.DS_Store

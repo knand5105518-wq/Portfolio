@@ -1,0 +1,31 @@
+{
+  "name": "krishna-portfolio-api",
+  "version": "1.0.0",
+  "description": "REST API and admin backend for the Krishna Nand Vishwakarma portfolio",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "dev:memory": "node --watch src/scripts/dev-memory.js",
+    "seed": "node src/scripts/seed-cli.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-validator": "^7.3.2",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.9.3",
+    "multer": "^2.2.0"
+  },
+  "main": "server.js",
+  "devDependencies": {
+    "mongodb-memory-server": "^11.2.0"
+  }
+}

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>Krishna Nand Vishwakarma | Software Developer</title>
+    <meta
+      name="description"
+      content="Krishna Nand Vishwakarma — Software Developer and MERN stack engineer building responsive web applications, REST APIs and practical full-stack products."
+    />
+    <meta name="author" content="Krishna Nand Vishwakarma" />
+    <meta name="theme-color" content="#080a0f" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f6f7fb" media="(prefers-color-scheme: light)" />
+    <link rel="canonical" href="https://krishnanand.dev/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Krishna Nand Vishwakarma | Software Developer" />
+    <meta
+      property="og:description"
+      content="MERN stack developer building responsive web applications, REST APIs and practical full-stack products."
+    />
+    <meta property="og:image" content="/assets/krishna-profile.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23080a0f'/%3E%3Ctext x='32' y='43' font-family='Verdana,sans-serif' font-size='28' font-weight='700' fill='%234cc9f0' text-anchor='middle'%3EKN%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Krishna Nand Vishwakarma",
+        "jobTitle": "Software Developer",
+        "email": "mailto:knand5105518@gmail.com",
+        "sameAs": [
+          "https://github.com/knand5105518-wq",
+          "https://www.linkedin.com/in/krishna-nand-vishwakarma-b0561b2a2/"
+        ]
+      }
+    </script>
+
+    <!-- Applies the saved theme before first paint so the page never flashes. -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("theme");
+          var theme =
+            saved ||
+            (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+          document.documentElement.dataset.theme = theme;
+        } catch (e) {
+          /* private mode — keep the dark default */
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
