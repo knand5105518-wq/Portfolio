@@ -6,7 +6,7 @@ async function start() {
   await connectDB();
 
   const app = createApp();
-  const server = app.listen(env.port, () => {
+ const server = app.listen(env.port, "0.0.0.0", () => {
     console.log(`API      http://localhost:${env.port}/api`);
     console.log(`Uploads  http://localhost:${env.port}/uploads`);
     console.log(`Env      ${env.nodeEnv}`);
